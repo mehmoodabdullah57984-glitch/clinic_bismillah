@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bismillah Homeo Clinic</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+header{
+    background:#0f766e;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    color:white;
+    text-decoration:none;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#d1fae5;
+}
+
+.hero{
+    min-height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("clinic.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.hero-content{
+    color:white;
+    max-width:850px;
+}
+
+.hero h1{
+    font-size:clamp(35px,6vw,60px);
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:clamp(18px,3vw,24px);
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1ea952;
+}
+
+.section{
+    padding:70px 8%;
+    text-align:center;
+}
+
+.section h2{
+    color:#0f766e;
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.about-box{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+    line-height:1.8;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0f766e;
+    margin-bottom:10px;
+}
+
+.cta{
+    background:#d1fae5;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.cta h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+footer{
+    background:#0f766e;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:bold;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .logo{
+        margin-bottom:12px;
+        font-size:22px;
+    }
+
+    nav{
+        justify-content:center;
+    }
+
+    nav a{
+        margin:5px 10px;
+        font-size:14px;
+    }
+
+    .hero{
+        min-height:80vh;
+        padding:20px;
+    }
+
+    .section{
+        padding:50px 15px;
+    }
+
+    .section h2{
+        font-size:28px;
+    }
+
+    .about-box{
+        padding:20px;
+    }
+
+    .cta h2{
+        font-size:28px;
+    }
+
+    .whatsapp{
+        padding:12px 16px;
+        font-size:14px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<a href="index.html" class="logo">BISMILLAH HOMEO CLINIC</a>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Bismillah Homeo Clinic</h1>
+<p>Professional Homeopathic Care by Professor Dr. Arshad Naz</p>
+
+<a href="https://wa.me/923332810777" target="_blank" class="btn">
+📞 Book Appointment on WhatsApp
+</a>
+</div>
+</section>
+
+<section class="section">
+<h2>Welcome</h2>
+
+<div class="about-box">
+<p>
+Welcome to Bismillah Homeo Clinic, a trusted healthcare center serving Baldia Town, Karachi. Under the guidance of Professor Dr. Arshad Naz, we provide natural, safe and effective homeopathic treatment with a commitment to patient care and long-term wellness.
+</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🩺 Consultation</h3>
+<p>Professional homeopathic consultation and treatment plans.</p>
+</div>
+
+<div class="card">
+<h3>🌿 Skin Treatment</h3>
+<p>Natural care for skin allergies, acne and chronic conditions.</p>
+</div>
+
+<div class="card">
+<h3>🍃 Digestive Care</h3>
+<p>Effective treatment for stomach and digestive disorders.</p>
+</div>
+
+<div class="card">
+<h3>👶 Child Care</h3>
+<p>Gentle homeopathic care for children and families.</p>
+</div>
+
+</div>
+</section>
+
+<section class="cta">
+<h2>Need Medical Assistance?</h2>
+<p>Contact us directly on WhatsApp for appointments.</p>
+<br>
+
+<a href="https://wa.me/923332810777" target="_blank" class="btn">
+💬 Contact Now
+</a>
+</section>
+
+<footer>
+<p>© 2026 Bismillah Homeo Clinic | Karachi, Pakistan</p>
+</footer>
+
+<a href="https://wa.me/923332810777" target="_blank" class="whatsapp">
+💬 WhatsApp
+</a>
+
+</body>
+</html>

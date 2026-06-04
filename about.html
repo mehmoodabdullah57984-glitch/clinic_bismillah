@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Bismillah Homeo Clinic</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f8fafc;
+}
+
+header{
+background:#0f766e;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+text-decoration:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#d1fae5;
+}
+
+.hero{
+background:linear-gradient(to right,#0f766e,#14b8a6);
+color:white;
+text-align:center;
+padding:90px 20px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.section{
+padding:70px 8%;
+}
+
+.doctor-card{
+max-width:1100px;
+margin:auto;
+background:white;
+padding:35px;
+border-radius:15px;
+box-shadow:0 4px 12px rgba(0,0,0,.1);
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+align-items:center;
+}
+
+.doctor-image{
+flex:1;
+text-align:center;
+}
+
+.doctor-image img{
+width:350px;
+height:400px;
+object-fit:cover;
+border-radius:15px;
+border:5px solid #000000;
+box-shadow:0 6px 15px rgba(0,0,0,.2);
+}
+.doctor-info{
+flex:2;
+line-height:1.9;
+font-size:17px;
+}
+
+.doctor-info h2{
+color:#0f766e;
+margin-bottom:15px;
+}
+
+.gallery-title{
+text-align:center;
+font-size:38px;
+color:#0f766e;
+margin-bottom:30px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1100px;
+margin:auto;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+.video-section{
+text-align:center;
+padding:70px 8%;
+}
+
+.video-section h2{
+font-size:38px;
+color:#0f766e;
+margin-bottom:25px;
+}
+
+.video-box{
+max-width:1000px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+footer{
+background:#0f766e;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.doctor-card{
+flex-direction:column;
+text-align:center;
+}
+
+.doctor-info{
+text-align:left;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<a href="index.html" class="logo">Bismillah Homeo Clinic</a>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1> DR ARSHAD NAZ</h1>
+<p>BISMILLAH HOMEO CLINIC• Baldia Town Karachi</p>
+</section>
+
+<section class="section">
+
+<div class="doctor-card">
+
+<div class="doctor-image">
+<img src="papa.jpg" alt="Dr Arshad Naz">
+</div>
+
+<div class="doctor-info">
+
+<h2>PROFESSOR DR ARSHAD NAZ</h2>
+
+<p>
+Professor Dr. Arshad Naz is a respected senior homeopathic physician,
+educator, and healthcare contributor based in Karachi, Pakistan.
+</p>
+
+<p>
+As the founder of <strong>Bismillah Homeo Clinic</strong>,
+he has dedicated many years to providing natural, safe, and effective
+homeopathic treatment to patients from different communities.
+</p>
+
+<p>
+Throughout his professional career, he has earned recognition for his
+commitment to patient care, ethical medical practice, and the advancement
+of homeopathic medicine.
+</p>
+
+<p>
+Dr. Arshad Naz also served as General Secretary of the Homeopathic
+Medical Association of Pakistan and has guided numerous students through
+teaching, mentoring, and professional development.
+</p>
+
+<p>
+His mission is to provide affordable healthcare while helping patients
+achieve long-term wellness through personalized homeopathic treatment
+and compassionate care.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="gallery-title">CLINIC GALLERY</h2>
+
+<div class="gallery">
+
+<img src="drarshad.jpg" alt="Doctor">
+
+<img src="clinic.jpg" alt="Clinic">
+
+<img src="award.jpg" alt="Award">
+
+<img src="certificate.jpg" alt="Certificate">
+
+</div>
+
+</section>
+
+<section class="video-section">
+
+<h2>Health Awareness Video</h2>
+
+<div class="video-box">
+
+<iframe
+width="100%"
+height="500"
+src="https://www.youtube.com/embed/zJ9ha7BP7v8"
+title="FROM STRUGGLE TO SUCCESS"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 BISMILLAH HOMEO CLINIC| Karachi, Pakistan</p>
+</footer>
+
+<a
+href="https://wa.me/923332810777"
+target="_blank"
+class="whatsapp"
+
+>
+
+💬 WhatsApp </a>
+
+</body>
+</html>
